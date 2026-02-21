@@ -1,0 +1,17 @@
+{
+  "name": "wayne-slack-food-order",
+  "version": "1.0.0",
+  "description": "Slack bot to retrieve food order messages",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node retrieve-food-order.js"
+  },
+  "keywords": ["slack", "food", "order"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@slack/web-api": "^7.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
